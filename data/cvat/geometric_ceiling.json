@@ -1,0 +1,36 @@
+{
+  "note": "arithmetic on ground-truth labels, NOT a measured result",
+  "ceiling_perfect_zones_no_clutter_rule": {
+    "correct": 843,
+    "total": 1114,
+    "accuracy": 0.7567324955116697,
+    "macro_f1": 0.7391788159571482,
+    "balanced_acc": 0.8381123058542413,
+    "confusion": {
+      "tn": 277,
+      "fp": 0,
+      "fn": 271,
+      "tp": 566
+    }
+  },
+  "trivial_baseline": {
+    "correct": 837,
+    "total": 1114,
+    "accuracy": 0.751346499102334,
+    "macro_f1": 0.4290107637109175,
+    "balanced_acc": 0.5,
+    "confusion": {
+      "tn": 0,
+      "fp": 277,
+      "fn": 0,
+      "tp": 837
+    }
+  },
+  "error_signatures": [
+    [
+      "proper",
+      "inside",
+      "yes"
+    ]
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "version": "campus_overlap_v1",
+  "seed": 42,
+  "rule": "stratified by vehicles-per-image tertile x any 'outside' vehicle; proportional allocation, at least one per stratum; near-duplicate pair excluded",
+  "density_tertile_cuts": [
+    10.0,
+    12.0
+  ],
+  "excluded": [
+    "campusA_s01_img0022",
+    "campusA_s01_img0030"
+  ],
+  "agreement_images": [
+    "campusA_s01_img0004",
+    "campusA_s01_img0005",
+    "campusA_s01_img0007",
+    "campusA_s01_img0014",
+    "campusA_s01_img0015",
+    "campusA_s01_img0016",
+    "campusA_s01_img0020",
+    "campusA_s01_img0021",
+    "campusA_s01_img0023",
+    "campusA_s01_img0027",
+    "campusA_s01_img0032",
+    "campusA_s01_img0038",
+    "campusA_s01_img0039",
+    "campusA_s01_img0046",
+    "campusA_s01_img0060",
+    "campusA_s01_img0061",
+    "campusA_s01_img0062",
+    "campusA_s01_img0068",
+    "campusA_s01_img0073",
+    "campusA_s01_img0074",
+    "campusA_s01_img0076",
+    "campusA_s01_img0084",
+    "campusA_s01_img0087",
+    "campusA_s01_img0092",
+    "campusA_s01_img0098"
+  ],
+  "agreement_vehicles": 281,
+  "agreement_quota": {
+    "low|outside": 8,
+    "low|no_outside": 2,
+    "high|outside": 7,
+    "medium|outside": 8
+  },
+  "practice_images": [
+    "campusA_s01_img0042",
+    "campusA_s01_img0045",
+    "campusA_s01_img0048",
+    "campusA_s01_img0059",
+    "campusA_s01_img0083"
+  ],
+  "practice_vehicles": 59,
+  "prevalence_full_dataset": {
+    "angle_status": 0.338,
+    "position_status": 0.207,
+    "clutter_status": 0.468
+  },
+  "prevalence_agreement_set": {
+    "angle_status": 0.345,
+    "position_status": 0.203,
+    "clutter_status": 0.463
+  },
+  "note": "Existing labels used only for stratification; never shown to annotators."
+}

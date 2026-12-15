@@ -1,0 +1,81 @@
+{
+    "_README": "DEMONSTRATION CONFIGURATION - NOT SURVEYED GROUND TRUTH. Slot polygons were fitted around vehicles detected in uploads/violations/20260902_225751/full_frame.jpg and are valid only for that camera view and image. 'orientation_angle' is calibrated to the median bounding-box aspect-ratio proxy observed in that frame (56.1 deg); it is NOT a measured vehicle heading. Do not present any of this as ground truth or use it for reported evaluation.",
+    "parking_zones": {
+        "DEMO_ZONE": {
+            "name": "DEMO ZONE (generated, not surveyed)",
+            "slots": [
+                {
+                    "id": "S1",
+                    "polygon": [
+                        [
+                            310,
+                            761
+                        ],
+                        [
+                            416,
+                            761
+                        ],
+                        [
+                            416,
+                            903
+                        ],
+                        [
+                            310,
+                            903
+                        ]
+                    ],
+                    "orientation_angle": 56.1,
+                    "type": "two_wheeler"
+                },
+                {
+                    "id": "S2",
+                    "polygon": [
+                        [
+                            429,
+                            768
+                        ],
+                        [
+                            528,
+                            768
+                        ],
+                        [
+                            528,
+                            901
+                        ],
+                        [
+                            429,
+                            901
+                        ]
+                    ],
+                    "orientation_angle": 56.1,
+                    "type": "two_wheeler"
+                },
+                {
+                    "id": "S3",
+                    "polygon": [
+                        [
+                            714,
+                            709
+                        ],
+                        [
+                            839,
+                            709
+                        ],
+                        [
+                            839,
+                            890
+                        ],
+                        [
+                            714,
+                            890
+                        ]
+                    ],
+                    "orientation_angle": 56.1,
+                    "type": "two_wheeler"
+                }
+            ],
+            "entry_exit_zones": [],
+            "boundary": []
+        }
+    }
+}

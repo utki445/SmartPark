@@ -1,0 +1,14 @@
+CODE LICENCE STATUS
+
+No software licence has been chosen for the Smart Park repository. As of this
+release the repository contains no LICENSE or COPYING file, and neither
+package.json nor setup.py declares a licence.
+
+Until a licence is chosen, the code (including scripts/export_release.py,
+scripts/dataset_ids.py and the evaluation scripts listed in
+reproducibility/experiment_manifest.json) remains all rights reserved by its
+authors. It is shared with reviewers so that the reported results can be
+checked and reproduced.
+
+An open-source licence (for example MIT or Apache-2.0) is intended to be chosen
+before public release, and will replace this file.

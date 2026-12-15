@@ -1,0 +1,52 @@
+{
+  "images": 100,
+  "instances": 1114,
+  "instances_per_image": {
+    "mean": 11.14,
+    "min": 4,
+    "max": 17
+  },
+  "label_distribution": {
+    "parking_status": {
+      "positive": "violation",
+      "count": 837,
+      "share": 0.751346499102334
+    },
+    "angle_status": {
+      "positive": "wrong_angle",
+      "count": 377,
+      "share": 0.3384201077199282
+    },
+    "position_status": {
+      "positive": "outside",
+      "count": 231,
+      "share": 0.2073608617594255
+    },
+    "clutter_status": {
+      "positive": "yes",
+      "count": 521,
+      "share": 0.46768402154398564
+    }
+  },
+  "derived_status_holds": {
+    "holds": 1114,
+    "total": 1114
+  },
+  "per_vehicle": {
+    "images_angle_varies": 100,
+    "images_all_constant": 0
+  },
+  "join_validation": {
+    "auc": 0.01762727664078355,
+    "null_mean": 0.41181961333924577,
+    "null_min": 0.3684994157687415,
+    "permutations": 400,
+    "p": 0.0024937655860349127
+  },
+  "viewpoints": {
+    "pairs": 4950,
+    "pairs_corr_gt_0_95": 1,
+    "mean_pairwise_corr": 0.3943423628807068,
+    "distinct": 99
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "detector": "yolov8n.pt",
+  "conf": 0.15,
+  "match_iou": 0.5,
+  "detection": {
+    "iou0.3": {
+      "tp": 1022,
+      "fp": 502,
+      "fn": 92,
+      "precision": 0.6706036745406824,
+      "recall": 0.9174147217235189,
+      "f1": 0.7748294162244124
+    },
+    "iou0.5": {
+      "tp": 992,
+      "fp": 532,
+      "fn": 122,
+      "precision": 0.6509186351706037,
+      "recall": 0.8904847396768402,
+      "f1": 0.7520849128127368
+    },
+    "iou0.7": {
+      "tp": 858,
+      "fp": 666,
+      "fn": 256,
+      "precision": 0.562992125984252,
+      "recall": 0.770197486535009,
+      "f1": 0.6504927975739196
+    }
+  },
+  "matched": 992,
+  "ground_truth": 1114,
+  "attributes": {
+    "angle_status": {
+      "macro_f1": 0.527092042009333,
+      "macro_f1_std": 0.021007498881187803,
+      "balanced_acc": 0.5400280217459844,
+      "accuracy": 0.5491392659627954,
+      "trivial_macro_f1": 0.39438339438339437,
+      "trivial_accuracy": 0.6512096774193549,
+      "positive_rate": 0.3487903225806452
+    },
+    "position_status": {
+      "macro_f1": 0.7555887000979382,
+      "macro_f1_std": 0.03498140441138348,
+      "balanced_acc": 0.8075828070881647,
+      "accuracy": 0.8155118149824032,
+      "trivial_macro_f1": 0.44332210998877664,
+      "trivial_accuracy": 0.7963709677419355,
+      "positive_rate": 0.20362903225806453
+    },
+    "clutter_status": {
+      "macro_f1": 0.6231312347267041,
+      "macro_f1_std": 0.02704159527477261,
+      "balanced_acc": 0.6381340314186066,
+      "accuracy": 0.6273589743589744,
+      "trivial_macro_f1": 0.3721518987341772,
+      "trivial_accuracy": 0.592741935483871,
+      "positive_rate": 0.40725806451612906
+    }
+  },
+  "parking_status_derived": {
+    "macro_f1": 0.4513106286224932,
+    "balanced_acc": 0.49449727399518195,
+    "accuracy": 0.6905241935483871,
+    "trivial_macro_f1": 0.4195435927442949,
+    "trivial_accuracy": 0.7227822580645161,
+    "confusion": {
+      "tn": 15,
+      "fp": 260,
+      "fn": 47,
+      "tp": 670
+    }
+  }
+}

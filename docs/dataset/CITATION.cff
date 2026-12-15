@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  Pre-release dataset, publicly accessible for research and reproducibility
+  (no open licence; see LICENSE_DATA.txt). If you use it, please cite it as below.
+type: dataset
+title: "Two-Wheeler Parking Compliance Dataset"
+version: 1.0.0-pre
+date-released: 2026-10-20
+authors:
+  - given-names: Utkarsh
+    family-names: Persai
+    affiliation: "School of Computer Science and Engineering (SCOPE)"
+  - given-names: Devansh
+    family-names: Rathore
+    affiliation: "School of Computer Science and Engineering (SCOPE)"
+  - given-names: Arka Jyoti
+    family-names: Mahaptra
+    affiliation: "School of Computer Science and Engineering (SCOPE)"
+contact:
+  - given-names: Goutam
+    family-names: Majumder
+    affiliation: "School of Computer Science and Engineering (SCOPE)"
+abstract: >-
+  100 images and 1,114 instance polygons of parked two-wheelers at one campus
+  parking area, with per-vehicle angle, position and clutter labels and a
+  derived parking-compliance label. Geometry is model-assisted (yolov8n-seg)
+  and the labels come from a single annotator before a written rubric existed.
+keywords:
+  - parking compliance
+  - two-wheeler
+  - instance segmentation
+  - smart parking

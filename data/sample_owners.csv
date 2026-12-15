@@ -1,0 +1,11 @@
+name,plate_number,email,phone,department,role,registration_id
+Rahul Sharma,MH 12 AB 1234,rahul.sharma@example.com,9876543210,CSE,student,21BCE1234
+Priya Patel,KA 05 CD 5678,priya.patel@example.com,9876543211,ECE,student,21BEC2345
+Amit Kumar,TN 09 EF 9012,amit.kumar@example.com,9876543212,MECH,student,21BME3456
+Sneha Reddy,AP 07 GH 3456,sneha.reddy@example.com,9876543213,CSE,student,21BCE4567
+Vikram Singh,DL 01 IJ 7890,vikram.singh@example.com,9876543214,IT,student,21BIT5678
+Dr. Meera Nair,KL 10 KL 2345,meera.nair@example.com,9876543215,CSE,faculty,FAC001
+Arjun Deshmukh,MH 14 MN 6789,arjun.d@example.com,9876543216,ECE,student,21BEC6789
+Kavitha Iyer,TN 11 OP 0123,kavitha.i@example.com,9876543217,EEE,staff,STF002
+Rohan Gupta,UP 32 QR 4567,rohan.g@example.com,9876543218,CSE,student,21BCE7890
+Ananya Mishra,MP 09 ST 8901,ananya.m@example.com,9876543219,IT,student,21BIT8901

@@ -1,0 +1,62 @@
+{
+  "config": {
+    "batch": "data/cvat/batch1",
+    "margin": 1.6,
+    "folds": 5,
+    "seed": 42,
+    "features": "geom"
+  },
+  "results": {
+    "angle_status": {
+      "macro_f1": 0.5928515200127323,
+      "macro_f1_std": 0.03503716511407617,
+      "balanced_acc": 0.6123757085592025,
+      "accuracy": 0.6093130740092831,
+      "majority_baseline": 0.6615798922800717,
+      "confusion": {
+        "tn": 444,
+        "fp": 293,
+        "fn": 142,
+        "tp": 235
+      }
+    },
+    "position_status": {
+      "macro_f1": 0.7585013189196361,
+      "macro_f1_std": 0.019694624141987187,
+      "balanced_acc": 0.8143422198996394,
+      "accuracy": 0.8137075526131946,
+      "majority_baseline": 0.7926391382405745,
+      "confusion": {
+        "tn": 718,
+        "fp": 165,
+        "fn": 42,
+        "tp": 189
+      }
+    },
+    "clutter_status": {
+      "macro_f1": 0.9364068975373249,
+      "macro_f1_std": 0.021315209662298048,
+      "balanced_acc": 0.9371525503844105,
+      "accuracy": 0.9370395491870852,
+      "majority_baseline": 0.5323159784560143,
+      "confusion": {
+        "tn": 555,
+        "fp": 38,
+        "fn": 32,
+        "tp": 489
+      }
+    },
+    "parking_status_derived": {
+      "macro_f1": 0.6763786120747108,
+      "balanced_acc": 0.6542210662974608,
+      "accuracy": 0.8016157989228008,
+      "majority_baseline": 0.751346499102334,
+      "confusion": {
+        "tn": 100,
+        "fp": 177,
+        "fn": 44,
+        "tp": 793
+      }
+    }
+  }
+}

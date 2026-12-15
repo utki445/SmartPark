@@ -1,0 +1,75 @@
+{
+  "detector": "D:\\Asus\\Desktop\\Project\\smart_park\\data\\models\\vehicle_detector.pt",
+  "conf": 0.25,
+  "match_iou": 0.5,
+  "detection": {
+    "iou0.3": {
+      "tp": 456,
+      "fp": 81,
+      "fn": 658,
+      "precision": 0.8491620111731844,
+      "recall": 0.40933572710951527,
+      "f1": 0.5523924894003633
+    },
+    "iou0.5": {
+      "tp": 423,
+      "fp": 114,
+      "fn": 691,
+      "precision": 0.7877094972067039,
+      "recall": 0.37971274685816875,
+      "f1": 0.5124167171411265
+    },
+    "iou0.7": {
+      "tp": 293,
+      "fp": 244,
+      "fn": 821,
+      "precision": 0.5456238361266295,
+      "recall": 0.263016157989228,
+      "f1": 0.3549364021804966
+    }
+  },
+  "matched": 423,
+  "ground_truth": 1114,
+  "attributes": {
+    "angle_status": {
+      "macro_f1": 0.4903503132134862,
+      "macro_f1_std": 0.05437115092458988,
+      "balanced_acc": 0.5084334748835355,
+      "accuracy": 0.4988414691454315,
+      "trivial_macro_f1": 0.3904899135446686,
+      "trivial_accuracy": 0.640661938534279,
+      "positive_rate": 0.35933806146572106
+    },
+    "position_status": {
+      "macro_f1": 0.6511185676738346,
+      "macro_f1_std": 0.035491293963242736,
+      "balanced_acc": 0.7255548794230335,
+      "accuracy": 0.7402574214644827,
+      "trivial_macro_f1": 0.45348837209302323,
+      "trivial_accuracy": 0.8297872340425532,
+      "positive_rate": 0.1702127659574468
+    },
+    "clutter_status": {
+      "macro_f1": 0.526725827731395,
+      "macro_f1_std": 0.02782081660409262,
+      "balanced_acc": 0.5405115150774542,
+      "accuracy": 0.5410825860299118,
+      "trivial_macro_f1": 0.39136690647482014,
+      "trivial_accuracy": 0.6430260047281324,
+      "positive_rate": 0.35697399527186763
+    }
+  },
+  "parking_status_derived": {
+    "macro_f1": 0.47215289636148694,
+    "balanced_acc": 0.4987503905029678,
+    "accuracy": 0.640661938534279,
+    "trivial_macro_f1": 0.40756302521008403,
+    "trivial_accuracy": 0.6879432624113475,
+    "confusion": {
+      "tn": 16,
+      "fp": 116,
+      "fn": 36,
+      "tp": 255
+    }
+  }
+}

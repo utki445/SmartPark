@@ -1,0 +1,20 @@
+# secrets and local state
+.env
+*.db
+*.sqlite3
+uploads/
+backups/
+logs/
+*.log
+# environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+# large or restricted data: download from the Google Drive package (README.md)
+*.pt
+data/cvat/batch1/images/*
+!data/cvat/batch1/images/.gitkeep
+dist/
+demo/

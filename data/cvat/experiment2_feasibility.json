@@ -1,0 +1,45 @@
+{
+  "experiment": "Experiment 2 - geometric baseline vs CVAT parking_status",
+  "date": "2026-09-07",
+  "status": "BLOCKED - not run, no measured result",
+  "blockers": {
+    "no_zones_for_these_images": "live config drawn on a 1200-wide image; CVAT images are 960x1280",
+    "viewpoints": {
+      "images": 100,
+      "approx_distinct_viewpoints": 99,
+      "pairs_corr_gt_0.95": 0,
+      "mean_pairwise_corr": 0.282
+    },
+    "no_painted_bay_markings": "unmarked paving; nothing objective to trace",
+    "engine_has_no_clutter_rule": true
+  },
+  "theoretical_ceiling_perfect_zones_no_clutter_rule": {
+    "note": "arithmetic on ground-truth labels, NOT a measured result",
+    "correct": 843,
+    "total": 1114,
+    "accuracy": 0.7567,
+    "macro_f1": 0.7392,
+    "balanced_acc": 0.8381,
+    "confusion": {
+      "tn": 277,
+      "fp": 0,
+      "fn": 271,
+      "tp": 566
+    },
+    "violation": {
+      "precision": 1.0,
+      "recall": 0.676,
+      "f1": 0.807
+    },
+    "proper": {
+      "precision": 0.505,
+      "recall": 1.0,
+      "f1": 0.672
+    },
+    "all_271_errors_are": "angle=proper, position=inside, clutter=yes"
+  },
+  "trivial_baseline": {
+    "accuracy": 0.7513,
+    "macro_f1": 0.429
+  }
+}

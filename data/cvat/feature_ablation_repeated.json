@@ -1,0 +1,262 @@
+{
+  "protocol": {
+    "repeats": 10,
+    "folds": 5,
+    "inner_folds": 5,
+    "seed": 42,
+    "bootstrap": 2000,
+    "margin": 1.6,
+    "fold_function": "train_attribute_probe.grouped_folds(groups, k, seed + r)",
+    "standardisation": "fitted on the training fold only",
+    "aggregation": "macro-F1 is the mean over repeats of the out-of-fold score; intervals bootstrap that mean over images. The majority vote across repeats is recorded for audit only: it scores an ensemble and is optimistic."
+  },
+  "instances": 1114,
+  "images": 100,
+  "attributes": {
+    "angle_status": {
+      "positives": 377,
+      "trivial_macro_f1": 0.39816315505132366,
+      "nested_family_choices": {
+        "cnn+geom": 16,
+        "geom": 34
+      },
+      "families": {
+        "cnn": {
+          "macro_f1": 0.5416072305856019,
+          "macro_f1_ci95": [
+            0.5194478080250288,
+            0.5632976383565077
+          ],
+          "macro_f1_sd_over_repeats": 0.011168666787192536,
+          "macro_f1_majority_vote": 0.5443339932904361
+        },
+        "geom": {
+          "macro_f1": 0.5920526388457332,
+          "macro_f1_ci95": [
+            0.5645890993352985,
+            0.6190443078035232
+          ],
+          "macro_f1_sd_over_repeats": 0.004651555046979695,
+          "macro_f1_majority_vote": 0.5929349938378847
+        },
+        "cnn+geom": {
+          "macro_f1": 0.5830483788212412,
+          "macro_f1_ci95": [
+            0.5583936268682744,
+            0.6069646058274893
+          ],
+          "macro_f1_sd_over_repeats": 0.00929835616012992,
+          "macro_f1_majority_vote": 0.6101029096797785
+        },
+        "nested": {
+          "macro_f1": 0.5829486140131823,
+          "macro_f1_ci95": [
+            0.5600532476578219,
+            0.6051856583497521
+          ],
+          "macro_f1_sd_over_repeats": 0.00914602632979616,
+          "macro_f1_majority_vote": 0.5889561344812347
+        }
+      },
+      "paired_differences": {
+        "geom - cnn": {
+          "difference": 0.05044540826013133,
+          "ci95": [
+            0.01755273653920107,
+            0.08384702829274222
+          ],
+          "excludes_zero": true
+        },
+        "cnn+geom - cnn": {
+          "difference": 0.04144114823563927,
+          "ci95": [
+            0.026784021373171974,
+            0.05531103946080016
+          ],
+          "excludes_zero": true
+        },
+        "cnn+geom - geom": {
+          "difference": -0.009004260024492061,
+          "ci95": [
+            -0.038510852491847526,
+            0.019698057820033702
+          ],
+          "excludes_zero": false
+        }
+      }
+    },
+    "position_status": {
+      "positives": 231,
+      "trivial_macro_f1": 0.44216324486730096,
+      "nested_family_choices": {
+        "cnn+geom": 50
+      },
+      "families": {
+        "cnn": {
+          "macro_f1": 0.7724038412947679,
+          "macro_f1_ci95": [
+            0.7503648856396105,
+            0.7947507168437518
+          ],
+          "macro_f1_sd_over_repeats": 0.013499716622692013,
+          "macro_f1_majority_vote": 0.7865936669330476
+        },
+        "geom": {
+          "macro_f1": 0.7569917578564961,
+          "macro_f1_ci95": [
+            0.7266746775881604,
+            0.7855719828389088
+          ],
+          "macro_f1_sd_over_repeats": 0.004367986864693587,
+          "macro_f1_majority_vote": 0.759487268061587
+        },
+        "cnn+geom": {
+          "macro_f1": 0.8462955722677183,
+          "macro_f1_ci95": [
+            0.827133551065917,
+            0.864221647414471
+          ],
+          "macro_f1_sd_over_repeats": 0.00887625922210051,
+          "macro_f1_majority_vote": 0.8534298495473496
+        },
+        "nested": {
+          "macro_f1": 0.8462955722677183,
+          "macro_f1_ci95": [
+            0.827133551065917,
+            0.864221647414471
+          ],
+          "macro_f1_sd_over_repeats": 0.00887625922210051,
+          "macro_f1_majority_vote": 0.8534298495473496
+        }
+      },
+      "paired_differences": {
+        "geom - cnn": {
+          "difference": -0.015412083438271829,
+          "ci95": [
+            -0.049765773085129555,
+            0.0176631280595932
+          ],
+          "excludes_zero": false
+        },
+        "cnn+geom - cnn": {
+          "difference": 0.07389173097295043,
+          "ci95": [
+            0.05698705274388691,
+            0.09014252416663314
+          ],
+          "excludes_zero": true
+        },
+        "cnn+geom - geom": {
+          "difference": 0.08930381441122226,
+          "ci95": [
+            0.05783103642942756,
+            0.11912492373706683
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    "clutter_status": {
+      "positives": 521,
+      "trivial_macro_f1": 0.3473930872876391,
+      "nested_family_choices": {
+        "geom": 50
+      },
+      "families": {
+        "cnn": {
+          "macro_f1": 0.5423557592525974,
+          "macro_f1_ci95": [
+            0.5202734704378963,
+            0.5648560544859275
+          ],
+          "macro_f1_sd_over_repeats": 0.014464163881089627,
+          "macro_f1_majority_vote": 0.5478793758590024
+        },
+        "geom": {
+          "macro_f1": 0.9385743194252724,
+          "macro_f1_ci95": [
+            0.9218806631936076,
+            0.9541504372846868
+          ],
+          "macro_f1_sd_over_repeats": 0.002050619658365023,
+          "macro_f1_majority_vote": 0.936942036485962
+        },
+        "cnn+geom": {
+          "macro_f1": 0.8255348890346633,
+          "macro_f1_ci95": [
+            0.8044039961882935,
+            0.8450713179387825
+          ],
+          "macro_f1_sd_over_repeats": 0.005081353877035345,
+          "macro_f1_majority_vote": 0.8468914221036463
+        },
+        "nested": {
+          "macro_f1": 0.9385743194252724,
+          "macro_f1_ci95": [
+            0.9218806631936076,
+            0.9541504372846868
+          ],
+          "macro_f1_sd_over_repeats": 0.002050619658365023,
+          "macro_f1_majority_vote": 0.936942036485962
+        }
+      },
+      "paired_differences": {
+        "geom - cnn": {
+          "difference": 0.396218560172675,
+          "ci95": [
+            0.36730933324346227,
+            0.42520076842054777
+          ],
+          "excludes_zero": true
+        },
+        "cnn+geom - cnn": {
+          "difference": 0.28317912978206594,
+          "ci95": [
+            0.2607280699613608,
+            0.30620733462343586
+          ],
+          "excludes_zero": true
+        },
+        "cnn+geom - geom": {
+          "difference": -0.11303943039060904,
+          "ci95": [
+            -0.133734110524263,
+            -0.09363106284048685
+          ],
+          "excludes_zero": true
+        }
+      }
+    }
+  },
+  "parking_status_derived": {
+    "cnn": {
+      "macro_f1": 0.5425710054975371,
+      "macro_f1_ci95": [
+        0.5206557167228689,
+        0.5645644307217896
+      ]
+    },
+    "geom": {
+      "macro_f1": 0.6711349472681729,
+      "macro_f1_ci95": [
+        0.629677569962256,
+        0.7106541443875223
+      ]
+    },
+    "cnn+geom": {
+      "macro_f1": 0.667361722859735,
+      "macro_f1_ci95": [
+        0.6420949451200477,
+        0.6928735502509585
+      ]
+    },
+    "nested": {
+      "macro_f1": 0.702532041961712,
+      "macro_f1_ci95": [
+        0.6733531009929448,
+        0.7325431749710359
+      ]
+    }
+  },
+  "parking_status_trivial_macro_f1": 0.4290107637109175
+}

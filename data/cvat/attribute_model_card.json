@@ -1,0 +1,22 @@
+{
+  "artefact": "data\\models\\attribute_classifier.pt",
+  "n_train": 898,
+  "train_fit": {
+    "angle_status": {
+      "train_fit_macro_f1": 0.6139141326960815,
+      "trivial_macro_f1": 0.3924221921515561,
+      "positive_rate": 0.35412026726057905
+    },
+    "position_status": {
+      "train_fit_macro_f1": 0.8000424942420302,
+      "trivial_macro_f1": 0.4467036352433765,
+      "positive_rate": 0.19265033407572382
+    },
+    "clutter_status": {
+      "train_fit_macro_f1": 0.6013687649661106,
+      "trivial_macro_f1": 0.38577291381668943,
+      "positive_rate": 0.37193763919821826
+    }
+  },
+  "detector": "yolov8s-seg.pt"
+}

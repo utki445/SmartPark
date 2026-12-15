@@ -1,0 +1,32 @@
+DATA ACCESS TERMS - Two-Wheeler Parking Compliance Dataset v1.0.0-pre
+
+PUBLIC ACCESS FOR RESEARCH AND REPRODUCIBILITY. NO OPEN LICENCE GRANTED.
+
+At the request of the project supervisor, this version is made publicly
+accessible (Google Drive, "anyone with the link") so that the results of the
+associated manuscript can be reviewed and reproduced. No open-content licence
+(such as Creative Commons) has been granted: the authors retain all rights in
+the photographs and annotations.
+
+You may download and use the data to review, reproduce or extend the
+experiments of the associated manuscript, and for other non-commercial
+research, provided you cite it (CITATION.cff).
+
+You may not:
+- attempt to identify, contact, track or penalise any person or vehicle owner
+  shown, or link number plates to owners or other records;
+- publish any image, or crop of an image, in which a face or a number plate
+  is legible;
+- redistribute the data elsewhere, or use it commercially.
+
+Privacy notice. The photographs were taken in a public parking area of a
+university campus. Faces and vehicle number plates have NOT been redacted in
+this version, and institutional permission and an ethics determination have
+not yet been recorded. A redacted version will replace this one once they are.
+
+Removal requests. If you appear in, or own a vehicle shown in, an image and
+want it removed, contact the supervisor below; the image will be withdrawn.
+
+Annotations derived from these images are covered by these same terms.
+
+Contact: Dr Goutam Majumder, School of Computer Science and Engineering (SCOPE).

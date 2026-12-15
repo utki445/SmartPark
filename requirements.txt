@@ -1,0 +1,31 @@
+# ============================================
+# Smart Park — Vision-Based Parking Compliance
+# ============================================
+
+# Core ML / Computer Vision
+ultralytics>=8.2.0          # YOLOv8 detection + tracking
+opencv-python>=4.9.0        # Image/video processing
+easyocr>=1.7.1              # License plate OCR
+numpy>=1.24.0               # Numerical operations
+Pillow>=10.0.0              # Image manipulation
+scipy>=1.11.0               # Geometric calculations
+shapely>=2.0.0              # Polygon operations (IoU, point-in-polygon)
+
+# Backend API
+fastapi>=0.110.0            # Web framework
+uvicorn[standard]>=0.27.0   # ASGI server
+websockets>=12.0            # WebSocket support
+python-multipart>=0.0.9     # File upload support
+pydantic>=2.5.0             # Data validation
+
+# Database
+sqlalchemy>=2.0.0           # ORM
+aiosqlite>=0.20.0           # Async SQLite support
+
+# Notification
+aiosmtplib>=3.0.0           # Async email sending
+jinja2>=3.1.0               # Email template rendering
+
+# Utilities
+python-dotenv>=1.0.0        # Environment variable management
+loguru>=0.7.0               # Better logging

@@ -1,0 +1,111 @@
+{
+  "weights": "yolov8s-seg.pt",
+  "conf": 0.25,
+  "circular": false,
+  "circularity_note": null,
+  "detection": {
+    "precision": 0.7534,
+    "recall": 0.8061,
+    "tp": 898,
+    "fp": 294,
+    "fn": 216
+  },
+  "mask_coverage": 1.0,
+  "arms": {
+    "box": {
+      "angle_status": {
+        "macro_f1": 0.5191,
+        "fold_std": 0.0305,
+        "balanced_acc": 0.5396,
+        "accuracy": 0.5245,
+        "trivial_macro_f1": 0.3924
+      },
+      "position_status": {
+        "macro_f1": 0.7708,
+        "fold_std": 0.0304,
+        "balanced_acc": 0.8187,
+        "accuracy": 0.8352,
+        "trivial_macro_f1": 0.4467
+      },
+      "clutter_status": {
+        "macro_f1": 0.5802,
+        "fold_std": 0.0248,
+        "balanced_acc": 0.5936,
+        "accuracy": 0.5869,
+        "trivial_macro_f1": 0.3858
+      }
+    },
+    "mask": {
+      "angle_status": {
+        "macro_f1": 0.5955,
+        "fold_std": 0.0262,
+        "balanced_acc": 0.6085,
+        "accuracy": 0.608,
+        "trivial_macro_f1": 0.3924
+      },
+      "position_status": {
+        "macro_f1": 0.7889,
+        "fold_std": 0.0192,
+        "balanced_acc": 0.8417,
+        "accuracy": 0.8474,
+        "trivial_macro_f1": 0.4467
+      },
+      "clutter_status": {
+        "macro_f1": 0.6004,
+        "fold_std": 0.0248,
+        "balanced_acc": 0.6113,
+        "accuracy": 0.6091,
+        "trivial_macro_f1": 0.3858
+      }
+    },
+    "both": {
+      "angle_status": {
+        "macro_f1": 0.5981,
+        "fold_std": 0.0285,
+        "balanced_acc": 0.6104,
+        "accuracy": 0.6114,
+        "trivial_macro_f1": 0.3924
+      },
+      "position_status": {
+        "macro_f1": 0.7919,
+        "fold_std": 0.019,
+        "balanced_acc": 0.8453,
+        "accuracy": 0.8497,
+        "trivial_macro_f1": 0.4467
+      },
+      "clutter_status": {
+        "macro_f1": 0.5998,
+        "fold_std": 0.0254,
+        "balanced_acc": 0.6101,
+        "accuracy": 0.6091,
+        "trivial_macro_f1": 0.3858
+      }
+    },
+    "gt_polygon": {
+      "angle_status": {
+        "macro_f1": 0.8866,
+        "fold_std": 0.0776,
+        "balanced_acc": 0.8947,
+        "accuracy": 0.8942,
+        "trivial_macro_f1": 0.3924
+      },
+      "position_status": {
+        "macro_f1": 0.7883,
+        "fold_std": 0.0261,
+        "balanced_acc": 0.8432,
+        "accuracy": 0.8463,
+        "trivial_macro_f1": 0.4467
+      },
+      "clutter_status": {
+        "macro_f1": 0.5935,
+        "fold_std": 0.026,
+        "balanced_acc": 0.6041,
+        "accuracy": 0.6024,
+        "trivial_macro_f1": 0.3858
+      }
+    }
+  },
+  "arms_not_run": {
+    "predicted_obb": "no pretrained oriented-box detector covers ground-level two-wheelers (Ultralytics *-obb checkpoints are trained on DOTA aerial imagery) and no oriented-box labels exist to train one; the gt_polygon arm gives the orientation an ideal oriented box would provide"
+  }
+}

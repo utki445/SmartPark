@@ -1,0 +1,171 @@
+{
+  "weights": "yolov8s-seg.pt",
+  "conf": 0.25,
+  "seg": true,
+  "match_iou": 0.5,
+  "folds": 5,
+  "repeats": 10,
+  "detection": {
+    "confidence_sweep": [
+      {
+        "conf": 0.1,
+        "tp": 969,
+        "fp": 833,
+        "fn": 145,
+        "precision": 0.5377,
+        "recall": 0.8698,
+        "f1": 0.6646
+      },
+      {
+        "conf": 0.15,
+        "tp": 943,
+        "fp": 575,
+        "fn": 171,
+        "precision": 0.6212,
+        "recall": 0.8465,
+        "f1": 0.7166
+      },
+      {
+        "conf": 0.2,
+        "tp": 920,
+        "fp": 403,
+        "fn": 194,
+        "precision": 0.6954,
+        "recall": 0.8259,
+        "f1": 0.755
+      },
+      {
+        "conf": 0.25,
+        "tp": 898,
+        "fp": 294,
+        "fn": 216,
+        "precision": 0.7534,
+        "recall": 0.8061,
+        "f1": 0.7788
+      },
+      {
+        "conf": 0.35,
+        "tp": 834,
+        "fp": 169,
+        "fn": 280,
+        "precision": 0.8315,
+        "recall": 0.7487,
+        "f1": 0.7879
+      },
+      {
+        "conf": 0.5,
+        "tp": 724,
+        "fp": 78,
+        "fn": 390,
+        "precision": 0.9027,
+        "recall": 0.6499,
+        "f1": 0.7557
+      }
+    ],
+    "ap": {
+      "AP50": 0.6969,
+      "AP75": 0.4303,
+      "AP@[.50:.95]": 0.4075,
+      "AR@[.50:.95]": 0.6
+    },
+    "ground_truth_instances": 1114
+  },
+  "coverage": {
+    "ground_truth": 1114,
+    "matched": 898,
+    "missed": 216,
+    "coverage": 0.8061,
+    "unmatched_detections": 294
+  },
+  "attributes": {
+    "angle_status": {
+      "conditional_macro_f1": 0.5938,
+      "conditional_macro_f1_ci95": [
+        0.5627,
+        0.625
+      ],
+      "across_repeat_sd": 0.0084,
+      "conditional_macro_f1_majority_vote": 0.5883,
+      "trivial_macro_f1": 0.3924,
+      "positives_matched": 318,
+      "matched": 898,
+      "positives_all_gt": 377,
+      "effective_recall_all_gt": 0.5011,
+      "conditional_recall": 0.594
+    },
+    "position_status": {
+      "conditional_macro_f1": 0.7873,
+      "conditional_macro_f1_ci95": [
+        0.7584,
+        0.8158
+      ],
+      "across_repeat_sd": 0.004,
+      "conditional_macro_f1_majority_vote": 0.7841,
+      "trivial_macro_f1": 0.4467,
+      "positives_matched": 173,
+      "matched": 898,
+      "positives_all_gt": 231,
+      "effective_recall_all_gt": 0.6247,
+      "conditional_recall": 0.8341
+    },
+    "clutter_status": {
+      "conditional_macro_f1": 0.5857,
+      "conditional_macro_f1_ci95": [
+        0.5545,
+        0.6154
+      ],
+      "across_repeat_sd": 0.0091,
+      "conditional_macro_f1_majority_vote": 0.5834,
+      "trivial_macro_f1": 0.3858,
+      "positives_matched": 334,
+      "matched": 898,
+      "positives_all_gt": 521,
+      "effective_recall_all_gt": 0.3812,
+      "conditional_recall": 0.5946
+    }
+  },
+  "overall_violation_all_gt": {
+    "precision": 0.5247,
+    "recall": 0.6808,
+    "recall_ci95": [
+      0.6571,
+      0.7049
+    ],
+    "macro_f1": 0.3467,
+    "macro_f1_ci95": [
+      0.3274,
+      0.3661
+    ],
+    "aggregation": "mean over repeats; intervals bootstrap the mean over images",
+    "majority_vote_decision": {
+      "precision": 0.5247,
+      "recall": 0.6846,
+      "macro_f1": 0.3444,
+      "tp": 573,
+      "fp": 519,
+      "fn": 264,
+      "tn": 41
+    },
+    "false_negatives_from_missed_detections": 205
+  },
+  "audit_records": {
+    "file": "data/cvat/system_level_records.csv",
+    "rows": 1408,
+    "outcome_counts": {
+      "TP": 573,
+      "FN": 59,
+      "FP": 225,
+      "FN_missed_detection": 205,
+      "FP_unmatched_detection": 294,
+      "TN": 41,
+      "TN_not_detected": 11
+    },
+    "note": "TN_not_detected vehicles receive no decision and are excluded from the confusion counts, like missed compliant vehicles"
+  },
+  "overall_violation_conditional": {
+    "precision": 0.7195,
+    "recall": 0.9016,
+    "macro_f1": 0.5181,
+    "aggregation": "mean over repeats"
+  }
+}

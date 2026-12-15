@@ -1,0 +1,75 @@
+{
+  "detector": "ground-truth boxes (control)",
+  "conf": 0.25,
+  "match_iou": 0.5,
+  "detection": {
+    "iou0.3": {
+      "tp": 1114,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "iou0.5": {
+      "tp": 1114,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "iou0.7": {
+      "tp": 1114,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "matched": 1114,
+  "ground_truth": 1114,
+  "attributes": {
+    "angle_status": {
+      "macro_f1": 0.5190401453113326,
+      "macro_f1_std": 0.02958838585049386,
+      "balanced_acc": 0.5282684526976994,
+      "accuracy": 0.5411918162735834,
+      "trivial_macro_f1": 0.39816315505132366,
+      "trivial_accuracy": 0.6615798922800719,
+      "positive_rate": 0.3384201077199282
+    },
+    "position_status": {
+      "macro_f1": 0.7533296399120544,
+      "macro_f1_std": 0.028106643182914195,
+      "balanced_acc": 0.80644009985382,
+      "accuracy": 0.8110546726004577,
+      "trivial_macro_f1": 0.44216324486730096,
+      "trivial_accuracy": 0.7926391382405745,
+      "positive_rate": 0.2073608617594255
+    },
+    "clutter_status": {
+      "macro_f1": 0.9510286102307081,
+      "macro_f1_std": 0.022212189494588024,
+      "balanced_acc": 0.952085730499148,
+      "accuracy": 0.9515538154364535,
+      "trivial_macro_f1": 0.3473930872876391,
+      "trivial_accuracy": 0.5323159784560144,
+      "positive_rate": 0.46768402154398564
+    }
+  },
+  "parking_status_derived": {
+    "macro_f1": 0.5306469824898461,
+    "balanced_acc": 0.5446713162446247,
+    "accuracy": 0.7531418312387792,
+    "trivial_macro_f1": 0.4290107637109175,
+    "trivial_accuracy": 0.751346499102334,
+    "confusion": {
+      "tn": 36,
+      "fp": 241,
+      "fn": 34,
+      "tp": 803
+    }
+  }
+}
