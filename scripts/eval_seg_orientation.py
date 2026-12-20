@@ -124,9 +124,10 @@ def geometry(boxes, angs, W, H, extra_box_angle=False):
         d = np.linalg.norm(cent - cent[i], axis=1)
         d[i] = 9e9
         nn_d = float(d.min()) if n > 1 else 1.0
-        near = np.sort(d)[:3]
+        k = min(3, n - 1)                 # other detections only (fixed 20 Dec 2026)
+        near = np.sort(d)[:k]
         if n > 1:
-            nb = np.argsort(d)[:3]
+            nb = np.argsort(d)[:k]
             dev_loc = float(abs(ang[i] - np.median(ang[nb])))
         else:
             dev_loc = 0.0

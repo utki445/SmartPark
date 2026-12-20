@@ -194,11 +194,12 @@ def geometric_features(manifest_path: Path, label_dir: Path):
             d = np.linalg.norm(cents - cents[k], axis=1)
             d[k] = 9e9
             nn = float(d.min()) if len(d) > 1 else 1.0
-            near = np.sort(d)[:3]
+            kk = min(3, len(polys) - 1)   # other vehicles only (fixed 20 Dec 2026)
+            near = np.sort(d)[:kk]
 
             # Same idea, but against the 3 physically nearest vehicles only.
             if len(polys) > 1:
-                nb = np.argsort(d)[:3]
+                nb = np.argsort(d)[:kk]
                 dev_loc = float(np.abs(((raw[k] - np.median(raw[nb]) + 90) % 180) - 90))
                 spread = float(np.std(raw[nb]))
             else:

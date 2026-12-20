@@ -159,9 +159,13 @@ def instance_geometry(
     for i in range(n):
         d = np.linalg.norm(cent - cent[i], axis=1)
         d[i] = 9e9                              # never count self as a neighbour
-        near = np.sort(d)[:3]
+        # Up to three OTHER detections. With n = 2 or 3 fewer than three exist;
+        # taking a fixed three would pull in the self placeholder (9e9) above
+        # and the focal angle. Fixed 20 Dec 2026; identical for n >= 4.
+        k = min(3, n - 1)
+        near = np.sort(d)[:k]
         if n > 1:
-            nb = np.argsort(d)[:3]
+            nb = np.argsort(d)[:k]
             dev_loc = float(abs(ang[i] - np.median(ang[nb])))
             nn_d = float(d.min())
             near_mean = float(near.mean())
