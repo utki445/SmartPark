@@ -1,0 +1,441 @@
+{
+  "weights": "yolov8s-seg.pt",
+  "conf": 0.25,
+  "seg": false,
+  "focal_population": 898,
+  "annotated_total": 1114,
+  "folds_frozen": true,
+  "bootstrap": 2000,
+  "conditions": {
+    "complete": {
+      "angle_status": {
+        "macro_f1": 0.5283,
+        "ci95": [
+          0.4906,
+          0.5668
+        ],
+        "repeats": 1,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0
+      },
+      "position_status": {
+        "macro_f1": 0.755,
+        "ci95": [
+          0.7193,
+          0.7895
+        ],
+        "repeats": 1,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0
+      },
+      "clutter_status": {
+        "macro_f1": 0.9418,
+        "ci95": [
+          0.9237,
+          0.958
+        ],
+        "repeats": 1,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0
+      }
+    },
+    "jitter": {
+      "angle_status": {
+        "macro_f1": 0.5221,
+        "ci95": [
+          0.496,
+          0.5489
+        ],
+        "repeats": 20,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0108
+      },
+      "position_status": {
+        "macro_f1": 0.7406,
+        "ci95": [
+          0.7095,
+          0.7702
+        ],
+        "repeats": 20,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0069
+      },
+      "clutter_status": {
+        "macro_f1": 0.9182,
+        "ci95": [
+          0.9015,
+          0.9334
+        ],
+        "repeats": 20,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0064
+      }
+    },
+    "missing": {
+      "angle_status": {
+        "macro_f1": 0.4956,
+        "ci95": [
+          0.4625,
+          0.5279
+        ],
+        "repeats": 1,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0
+      },
+      "position_status": {
+        "macro_f1": 0.7949,
+        "ci95": [
+          0.7606,
+          0.8274
+        ],
+        "repeats": 1,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0
+      },
+      "clutter_status": {
+        "macro_f1": 0.6789,
+        "ci95": [
+          0.6432,
+          0.7121
+        ],
+        "repeats": 1,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0
+      }
+    },
+    "real": {
+      "angle_status": {
+        "macro_f1": 0.5191,
+        "ci95": [
+          0.4858,
+          0.5515
+        ],
+        "repeats": 1,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0
+      },
+      "position_status": {
+        "macro_f1": 0.7708,
+        "ci95": [
+          0.7414,
+          0.8012
+        ],
+        "repeats": 1,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0
+      },
+      "clutter_status": {
+        "macro_f1": 0.5802,
+        "ci95": [
+          0.5452,
+          0.6151
+        ],
+        "repeats": 1,
+        "aggregation": "mean over repetitions",
+        "sd_over_repeats": 0.0
+      }
+    }
+  },
+  "differences_from_A": {
+    "jitter": {
+      "angle_status": {
+        "difference": -0.0062,
+        "ci95": [
+          -0.0252,
+          0.0131
+        ]
+      },
+      "position_status": {
+        "difference": -0.0145,
+        "ci95": [
+          -0.0277,
+          -0.0019
+        ]
+      },
+      "clutter_status": {
+        "difference": -0.0236,
+        "ci95": [
+          -0.0333,
+          -0.0143
+        ]
+      }
+    },
+    "missing": {
+      "angle_status": {
+        "difference": -0.0327,
+        "ci95": [
+          -0.0616,
+          -0.0047
+        ]
+      },
+      "position_status": {
+        "difference": 0.0398,
+        "ci95": [
+          0.0052,
+          0.0729
+        ]
+      },
+      "clutter_status": {
+        "difference": -0.2628,
+        "ci95": [
+          -0.2969,
+          -0.2302
+        ]
+      }
+    },
+    "real": {
+      "angle_status": {
+        "difference": -0.0091,
+        "ci95": [
+          -0.0508,
+          0.0311
+        ]
+      },
+      "position_status": {
+        "difference": 0.0157,
+        "ci95": [
+          -0.0243,
+          0.0571
+        ]
+      },
+      "clutter_status": {
+        "difference": -0.3616,
+        "ci95": [
+          -0.3944,
+          -0.3307
+        ]
+      }
+    }
+  },
+  "clutter_share_of_A_to_D": {
+    "localisation (A->B)": 0.065,
+    "missing neighbours (A->C)": 0.727
+  },
+  "same_size_random_removal": {
+    "angle_status": {
+      "mean": 0.5139,
+      "sd": 0.0124,
+      "range95": [
+        0.4907,
+        0.5355
+      ],
+      "detector_misses": 0.4956,
+      "fraction_of_random_at_or_below_detector_misses": 0.03,
+      "repeats": 100
+    },
+    "position_status": {
+      "mean": 0.7084,
+      "sd": 0.0134,
+      "range95": [
+        0.6824,
+        0.7324
+      ],
+      "detector_misses": 0.7949,
+      "fraction_of_random_at_or_below_detector_misses": 1.0,
+      "repeats": 100
+    },
+    "clutter_status": {
+      "mean": 0.8472,
+      "sd": 0.0121,
+      "range95": [
+        0.8238,
+        0.872
+      ],
+      "detector_misses": 0.6789,
+      "fraction_of_random_at_or_below_detector_misses": 0.0,
+      "repeats": 100
+    }
+  },
+  "thinning_curve": [
+    {
+      "retain_fraction_of_all_vehicles": 1.0,
+      "angle_status": {
+        "mean": 0.5283,
+        "sd": 0.0,
+        "range95": [
+          0.5283,
+          0.5283
+        ]
+      },
+      "position_status": {
+        "mean": 0.755,
+        "sd": 0.0,
+        "range95": [
+          0.755,
+          0.755
+        ]
+      },
+      "clutter_status": {
+        "mean": 0.9418,
+        "sd": 0.0,
+        "range95": [
+          0.9418,
+          0.9418
+        ]
+      }
+    },
+    {
+      "retain_fraction_of_all_vehicles": 0.9,
+      "angle_status": {
+        "mean": 0.5216,
+        "sd": 0.0106,
+        "range95": [
+          0.5035,
+          0.5406
+        ]
+      },
+      "position_status": {
+        "mean": 0.7217,
+        "sd": 0.0109,
+        "range95": [
+          0.698,
+          0.7399
+        ]
+      },
+      "clutter_status": {
+        "mean": 0.8978,
+        "sd": 0.0099,
+        "range95": [
+          0.8796,
+          0.9158
+        ]
+      }
+    },
+    {
+      "retain_fraction_of_all_vehicles": 0.806,
+      "angle_status": {
+        "mean": 0.5144,
+        "sd": 0.0141,
+        "range95": [
+          0.4877,
+          0.5404
+        ]
+      },
+      "position_status": {
+        "mean": 0.7032,
+        "sd": 0.0144,
+        "range95": [
+          0.6744,
+          0.7292
+        ]
+      },
+      "clutter_status": {
+        "mean": 0.8487,
+        "sd": 0.0123,
+        "range95": [
+          0.8247,
+          0.8691
+        ]
+      }
+    },
+    {
+      "retain_fraction_of_all_vehicles": 0.7,
+      "angle_status": {
+        "mean": 0.511,
+        "sd": 0.0143,
+        "range95": [
+          0.4825,
+          0.5407
+        ]
+      },
+      "position_status": {
+        "mean": 0.69,
+        "sd": 0.0163,
+        "range95": [
+          0.657,
+          0.7167
+        ]
+      },
+      "clutter_status": {
+        "mean": 0.7855,
+        "sd": 0.0195,
+        "range95": [
+          0.7433,
+          0.8255
+        ]
+      }
+    },
+    {
+      "retain_fraction_of_all_vehicles": 0.6,
+      "angle_status": {
+        "mean": 0.5088,
+        "sd": 0.0158,
+        "range95": [
+          0.4772,
+          0.5394
+        ]
+      },
+      "position_status": {
+        "mean": 0.6785,
+        "sd": 0.0164,
+        "range95": [
+          0.6498,
+          0.7093
+        ]
+      },
+      "clutter_status": {
+        "mean": 0.7234,
+        "sd": 0.0155,
+        "range95": [
+          0.6867,
+          0.751
+        ]
+      }
+    },
+    {
+      "retain_fraction_of_all_vehicles": 0.5,
+      "angle_status": {
+        "mean": 0.512,
+        "sd": 0.0153,
+        "range95": [
+          0.4827,
+          0.539
+        ]
+      },
+      "position_status": {
+        "mean": 0.6786,
+        "sd": 0.0157,
+        "range95": [
+          0.6488,
+          0.7096
+        ]
+      },
+      "clutter_status": {
+        "mean": 0.6829,
+        "sd": 0.0158,
+        "range95": [
+          0.6524,
+          0.7139
+        ]
+      }
+    },
+    {
+      "retain_fraction_of_all_vehicles": 0.3,
+      "angle_status": {
+        "mean": 0.5104,
+        "sd": 0.0178,
+        "range95": [
+          0.4732,
+          0.5431
+        ]
+      },
+      "position_status": {
+        "mean": 0.6713,
+        "sd": 0.0162,
+        "range95": [
+          0.6417,
+          0.7043
+        ]
+      },
+      "clutter_status": {
+        "mean": 0.6321,
+        "sd": 0.0181,
+        "range95": [
+          0.5949,
+          0.6647
+        ]
+      }
+    }
+  ],
+  "thinning_curve_definition": "per image, round((1 - retain) * n) vehicles drawn uniformly from all annotated vehicles are hidden as neighbours; focal vehicles stay evaluated"
+}

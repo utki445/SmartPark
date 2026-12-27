@@ -1,0 +1,76 @@
+detector,site,result,n,positives,f1_or_macro_f1,ci95,recall,precision_or_false_alarm_rate,ap50_or_trivial_macro_f1,ap_or_auc
+yolo11n-seg.pt,A,detection,1114,,0.7925,,0.763,0.8244,0.7299,0.4683
+yolo11n-seg.pt,B,detection,1267,,0.6928,,0.6283,0.7721,0.6502,0.4185
+yolo11n-seg.pt,A,siteA_cv:angle_status,850,313,0.6169,"[0.578, 0.6561]",0.5923,0.3456,0.3872,
+yolo11n-seg.pt,A,siteA_cv:position_status,850,158,0.7921,"[0.7574, 0.8233]",0.8259,0.1392,0.4488,
+yolo11n-seg.pt,A,siteA_cv:clutter_status,850,306,0.5794,"[0.5436, 0.6131]",0.5641,0.3886,0.3902,
+yolo11n-seg.pt,B,transfer:angle_status,730,4,0.4811,"[0.4642, 0.5074]",0.25,0.1116,0.4986,0.4986
+yolo11n-seg.pt,B,transfer:position_status,714,3,0.1617,"[0.1307, 0.1934]",1.0,0.8143,0.4989,0.7009
+yolo11n-seg.pt,B,transfer:clutter_status,729,4,0.0349,"[0.0199, 0.0531]",0.75,0.9683,0.4986,0.6421
+yolo11n-seg.pt,B,transfer:parking_status,715,6,0.0126,"[0.0055, 0.0214]",1.0,0.9958,0.4979,
+yolo11n-seg.pt,B,polygon_input_transfer:angle_status,1041,7,0.485,"[0.4621, 0.514]",0.5714,0.1451,0.4983,0.5964
+yolo11n-seg.pt,B,polygon_input_transfer:position_status,1021,5,0.2109,"[0.1756, 0.2425]",1.0,0.7431,0.4988,0.7598
+yolo11n-seg.pt,B,polygon_input_transfer:clutter_status,1042,10,0.093,"[0.0682, 0.1197]",0.7,0.906,0.4976,0.3425
+yolo11n-seg.pt,B,siteB_cv:angle_status,730,4,0.5182,"[0.4915, 0.5673]",0.225,0.0357,0.4986,
+yolo11n-seg.pt,B,siteB_cv:position_status,714,3,0.4892,"[0.4853, 0.4926]",0.0,0.0383,0.4989,
+yolo11n-seg.pt,B,siteB_cv:clutter_status,729,4,0.506,"[0.4835, 0.5412]",0.25,0.0567,0.4986,
+yolo11s-seg.pt,A,detection,1114,,0.7785,,0.7998,0.7583,0.7295,0.3814
+yolo11s-seg.pt,B,detection,1267,,0.7809,,0.7948,0.7675,0.808,0.6201
+yolo11s-seg.pt,A,siteA_cv:angle_status,891,319,0.5757,"[0.5443, 0.6088]",0.6129,0.4309,0.391,
+yolo11s-seg.pt,A,siteA_cv:position_status,891,179,0.8203,"[0.7947, 0.8457]",0.8525,0.1251,0.4442,
+yolo11s-seg.pt,A,siteA_cv:clutter_status,891,322,0.5704,"[0.5413, 0.5976]",0.572,0.4112,0.3897,
+yolo11s-seg.pt,B,transfer:angle_status,873,6,0.3691,"[0.3489, 0.3911]",0.3333,0.4256,0.4983,0.2945
+yolo11s-seg.pt,B,transfer:position_status,854,4,0.0781,"[0.0524, 0.1033]",1.0,0.9212,0.4988,0.7591
+yolo11s-seg.pt,B,transfer:clutter_status,872,7,0.0825,"[0.0593, 0.1059]",1.0,0.9202,0.498,0.4339
+yolo11s-seg.pt,B,transfer:parking_status,855,9,0.0164,"[0.0085, 0.0245]",1.0,0.9941,0.4974,
+yolo11s-seg.pt,B,polygon_input_transfer:angle_status,1041,7,0.3151,"[0.2882, 0.341]",0.0,0.5368,0.4983,0.2147
+yolo11s-seg.pt,B,polygon_input_transfer:position_status,1021,5,0.1031,"[0.071, 0.136]",1.0,0.8917,0.4988,0.7478
+yolo11s-seg.pt,B,polygon_input_transfer:clutter_status,1042,10,0.1418,"[0.1122, 0.1679]",0.7,0.845,0.4976,0.3064
+yolo11s-seg.pt,B,siteB_cv:angle_status,873,6,0.5337,"[0.4851, 0.5861]",0.4833,0.0577,0.4983,
+yolo11s-seg.pt,B,siteB_cv:position_status,854,4,0.5051,"[0.4841, 0.5444]",0.2,0.0467,0.4988,
+yolo11s-seg.pt,B,siteB_cv:clutter_status,872,7,0.4715,"[0.4542, 0.4943]",0.3429,0.1599,0.498,
+yolov8m-seg.pt,A,detection,1114,,0.7535,,0.7684,0.7392,0.7065,0.3543
+yolov8m-seg.pt,B,detection,1267,,0.8321,,0.8098,0.8557,0.8474,0.6603
+yolov8m-seg.pt,A,siteA_cv:angle_status,856,307,0.5823,"[0.5464, 0.6164]",0.6277,0.4302,0.3907,
+yolov8m-seg.pt,A,siteA_cv:position_status,856,165,0.8228,"[0.7983, 0.8473]",0.8673,0.1237,0.4467,
+yolov8m-seg.pt,A,siteA_cv:clutter_status,856,299,0.5405,"[0.5122, 0.5675]",0.5649,0.4551,0.3942,
+yolov8m-seg.pt,B,transfer:angle_status,892,6,0.4943,"[0.4919, 0.4966]",0.0,0.0158,0.4983,0.2865
+yolov8m-seg.pt,B,transfer:position_status,873,5,0.1667,"[0.1346, 0.1954]",1.0,0.8099,0.4986,0.8293
+yolov8m-seg.pt,B,transfer:clutter_status,891,8,0.0969,"[0.0675, 0.1256]",0.75,0.9015,0.4977,0.3814
+yolov8m-seg.pt,B,transfer:parking_status,874,10,0.0591,"[0.0299, 0.0903]",0.9,0.9491,0.4971,
+yolov8m-seg.pt,B,polygon_input_transfer:angle_status,1041,7,0.4927,"[0.4899, 0.4952]",0.0,0.0222,0.4983,0.4141
+yolov8m-seg.pt,B,polygon_input_transfer:position_status,1021,5,0.2039,"[0.1715, 0.2345]",1.0,0.7539,0.4988,0.7988
+yolov8m-seg.pt,B,polygon_input_transfer:clutter_status,1042,10,0.1512,"[0.1156, 0.1835]",0.7,0.8324,0.4976,0.3276
+yolov8m-seg.pt,B,siteB_cv:angle_status,892,6,0.522,"[0.486, 0.5759]",0.3,0.0482,0.4983,
+yolov8m-seg.pt,B,siteB_cv:position_status,873,5,0.4933,"[0.4778, 0.5209]",0.16,0.0674,0.4986,
+yolov8m-seg.pt,B,siteB_cv:clutter_status,891,8,0.4797,"[0.46, 0.5042]",0.275,0.1337,0.4977,
+yolov8n-seg.pt,A,detection,1114,,1.0,,1.0,1.0,0.9869,0.8565
+yolov8n-seg.pt,B,detection,1267,,0.6526,,0.6219,0.6864,0.5522,0.351
+yolov8n-seg.pt,A,siteA_cv:angle_status,1114,377,0.9734,"[0.9595, 0.9855]",0.9645,0.0178,0.3982,
+yolov8n-seg.pt,A,siteA_cv:position_status,1114,231,0.7567,"[0.7278, 0.786]",0.8065,0.1863,0.4422,
+yolov8n-seg.pt,A,siteA_cv:clutter_status,1114,521,0.9456,"[0.93, 0.9596]",0.9434,0.0521,0.3474,
+yolov8n-seg.pt,B,transfer:angle_status,730,5,0.4301,"[0.4196, 0.4399]",0.0,0.24,0.4983,0.4036
+yolov8n-seg.pt,B,transfer:position_status,714,4,0.2438,"[0.213, 0.274]",1.0,0.6915,0.4986,0.7743
+yolov8n-seg.pt,B,transfer:clutter_status,728,5,0.153,"[0.1257, 0.1809]",0.6,0.8257,0.4983,0.2916
+yolov8n-seg.pt,B,transfer:parking_status,715,7,0.0224,"[0.0114, 0.0344]",1.0,0.9873,0.4975,
+yolov8n-seg.pt,B,polygon_input_transfer:angle_status,1041,7,0.454,"[0.4341, 0.4774]",0.4286,0.2089,0.4983,0.6033
+yolov8n-seg.pt,B,polygon_input_transfer:position_status,1021,5,0.2653,"[0.2362, 0.2911]",1.0,0.6526,0.4988,0.7894
+yolov8n-seg.pt,B,polygon_input_transfer:clutter_status,1042,10,0.1354,"[0.1082, 0.1634]",0.6,0.8517,0.4976,0.2929
+yolov8n-seg.pt,B,siteB_cv:angle_status,730,5,0.5528,"[0.4879, 0.6211]",0.54,0.0465,0.4983,
+yolov8n-seg.pt,B,siteB_cv:position_status,714,4,0.4911,"[0.4816, 0.5072]",0.075,0.0558,0.4986,
+yolov8n-seg.pt,B,siteB_cv:clutter_status,728,5,0.5168,"[0.4834, 0.5605]",0.34,0.0621,0.4983,
+yolov8s-seg.pt,A,detection,1114,,0.7788,,0.8061,0.7534,0.6969,0.4075
+yolov8s-seg.pt,B,detection,1267,,0.7324,,0.7506,0.715,0.7276,0.5352
+yolov8s-seg.pt,A,siteA_cv:angle_status,898,318,0.5938,"[0.5627, 0.625]",0.594,0.3843,0.3924,
+yolov8s-seg.pt,A,siteA_cv:position_status,898,173,0.7873,"[0.7584, 0.8158]",0.8341,0.1514,0.4467,
+yolov8s-seg.pt,A,siteA_cv:clutter_status,898,334,0.5857,"[0.5545, 0.6154]",0.5946,0.4041,0.3858,
+yolov8s-seg.pt,B,transfer:angle_status,839,5,0.4961,"[0.4937, 0.4982]",0.0,0.0096,0.4985,0.446
+yolov8s-seg.pt,B,transfer:position_status,820,3,0.0777,"[0.0465, 0.1097]",1.0,0.9204,0.4991,0.7201
+yolov8s-seg.pt,B,transfer:clutter_status,839,7,0.0661,"[0.0465, 0.0859]",0.7143,0.9363,0.4979,0.4203
+yolov8s-seg.pt,B,transfer:parking_status,822,9,0.0363,"[0.021, 0.0523]",1.0,0.9742,0.4972,
+yolov8s-seg.pt,B,polygon_input_transfer:angle_status,1041,7,0.4964,"[0.4943, 0.4983]",0.0,0.0077,0.4983,0.4083
+yolov8s-seg.pt,B,polygon_input_transfer:position_status,1021,5,0.1328,"[0.0911, 0.1724]",1.0,0.8543,0.4988,0.728
+yolov8s-seg.pt,B,polygon_input_transfer:clutter_status,1042,10,0.1427,"[0.1122, 0.173]",0.6,0.8421,0.4976,0.3453
+yolov8s-seg.pt,B,siteB_cv:angle_status,839,5,0.5017,"[0.4837, 0.5354]",0.14,0.0466,0.4985,
+yolov8s-seg.pt,B,siteB_cv:position_status,820,3,0.5204,"[0.491, 0.5779]",0.2333,0.0261,0.4991,
+yolov8s-seg.pt,B,siteB_cv:clutter_status,839,7,0.5027,"[0.4764, 0.5361]",0.3143,0.0869,0.4979,
