@@ -2,7 +2,7 @@
 
 Status: 27 December 2026. Detection carries over from Site A (campus) to Site B; the attribute classifiers do not.
 
-Site B was used only for testing. The classifiers were fitted on Site A and applied unchanged. Site B photographs and per-vehicle labels are not in this repository, because the photographs show number plates and location stamps. Only totals are published here. The photographs are available through [Google Drive](https://drive.google.com/drive/folders/1k6bIKG-O9hNoq3PAgdVzEFxZj2aA_pt_); the labels are held back until the inter-annotator agreement study is complete.
+Site B was used only for testing. The classifiers were fitted on Site A and applied unchanged. Site B photographs and per-vehicle labels are not in this repository, because the photographs show number plates and location stamps. Only totals are published here. The photographs are available through [Google Drive](https://drive.google.com/drive/folders/1k6bIKG-O9hNoq3PAgdVzEFxZj2aA_pt_?usp=sharing); the labels are held back until the inter-annotator agreement study is complete.
 
 ## Data
 
