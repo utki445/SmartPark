@@ -11,7 +11,7 @@ Smart Park judges every parked two-wheeler in a photograph individually — is i
 |---|---|
 | Paper (PDF) | [`docs/SmartPark_Research_Report.pdf`](docs/SmartPark_Research_Report.pdf), LaTeX source in [`docs/latex/`](docs/latex/) |
 | Dataset, Site A (campus, 100 photographs) | **Google Drive:** https://drive.google.com/drive/folders/1WbY3kKKIbo8pGFjNygVi4Q9R7WBrFYAU |
-| Dataset, Site B (railway parking, 135 photographs) | **Google Drive, access on request:** https://drive.google.com/drive/folders/1k6bIKG-O9hNoq3PAgdVzEFxZj2aA_pt_ |
+| Dataset, Site B (railway parking, 135 photographs) | **Google Drive:** https://drive.google.com/drive/folders/1k6bIKG-O9hNoq3PAgdVzEFxZj2aA_pt_ |
 | Complete package (dataset + original CVAT export + all models + results, one zip) and model files | **GitHub Release:** https://github.com/utki445/SmartPark/releases/tag/v1.0.0-pre |
 | Dataset documentation | [`docs/dataset/`](docs/dataset/) — datasheet, annotation handbook, access terms |
 
@@ -59,7 +59,7 @@ The `two_wheeler_compliance_v1.0/` folder in the zip is the dataset release itse
 
 ### Site B photographs
 
-The 135 photographs of the second site are in a separate [Google Drive folder](https://drive.google.com/drive/folders/1k6bIKG-O9hNoq3PAgdVzEFxZj2aA_pt_) as `SmartPark_SiteB_images_v1.0.zip` (≈ 462 MB). Access is on request, because number plates are legible and some photographs carry a printed location and time stamp: open the link, choose **Request access**, and state your name, institution and purpose. The same access terms apply.
+The 135 photographs of the second site are in a separate [Google Drive folder](https://drive.google.com/drive/folders/1k6bIKG-O9hNoq3PAgdVzEFxZj2aA_pt_) as `SmartPark_SiteB_images_v1.0.zip` (≈ 462 MB). Anyone with the link can download it. Number plates are legible and some photographs carry a printed location and time stamp, so the access terms below apply.
 
 SHA-256: `755ca03cdd2a6934b72c4f230e6bcd7e48058f7b7581f0afc7dab2fc3a578055`
 
